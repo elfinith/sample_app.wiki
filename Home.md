@@ -1,0 +1,1 @@
+http://rails.method.kz
